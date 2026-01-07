@@ -191,3 +191,13 @@ export interface CompanyLevelInfo {
   };
 }
 
+export interface PathwayAssignment {
+  id: string;
+  userId: string;
+  pathwayId: string;
+  assignedAt: Date;
+  dueDate?: Date;
+  status: "upcoming" | "in_progress" | "completed";
+  lastAccessedAt?: Date;
+}
+

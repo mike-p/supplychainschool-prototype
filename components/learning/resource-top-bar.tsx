@@ -44,9 +44,9 @@ export function ResourceTopBar({
   useEffect(() => {
     const prog = getResourceProgress(resource.id);
     setProgress(prog);
-    setIsCompleted(prog?.status === "completed" ?? false);
-    setIsInProgress(prog?.status === "in_progress" ?? false);
-    setPercent(prog?.percent ?? 0);
+    setIsCompleted(prog?.status === "completed" || false);
+    setIsInProgress(prog?.status === "in_progress" || false);
+    setPercent(prog?.percent || 0);
   }, [resource.id]);
 
   // Determine primary CTA - only show Start if not started, no Resume button needed
