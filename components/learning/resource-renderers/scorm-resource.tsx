@@ -91,8 +91,8 @@ export function ScormResource({ resource, onExit, backLink, onMarkComplete }: Sc
     <div className="relative">
       {/* Exit Control - Always visible, outside iframe */}
       <div className="absolute top-4 right-4 z-50">
-        <Button
-          variant="destructive"
+          <Button
+            variant="outline"
           size="sm"
           onClick={handleExit}
           className="shadow-lg"

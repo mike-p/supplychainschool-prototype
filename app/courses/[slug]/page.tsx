@@ -42,7 +42,7 @@ export default async function CourseDetailPage({ params }: CourseDetailPageProps
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
-                {course.modules.map((module, moduleIndex) => (
+                {course.modules.map((module: any, moduleIndex: number) => (
                   <div key={module.id} className="border border-border rounded-lg p-4">
                     <div className="flex items-start justify-between mb-3">
                       <div className="flex-1">

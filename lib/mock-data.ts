@@ -496,6 +496,10 @@ export function getPathwayBySlug(slug: string): Pathway | undefined {
   return mockPathways.find((p) => p.slug === slug);
 }
 
+export function getCourseBySlug(slug: string): typeof mockCourses[0] | undefined {
+  return mockCourses.find((c) => c.slug === slug);
+}
+
 export function getResourceById(id: string): Resource | undefined {
   return mockResources.find((r) => r.id === id);
 }

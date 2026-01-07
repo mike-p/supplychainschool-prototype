@@ -96,6 +96,7 @@ export default function AssessmentResultsPage() {
             </div>
           </CardContent>
         </Card>
+      </div>
     </PageLayout>
   );
 }

@@ -52,7 +52,7 @@ export function DashboardContent({ urlState }: DashboardContentProps) {
         <h2 className="text-3xl font-heading font-bold mb-6">Your Progress</h2>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {enrollments.map((enrollment) => {
-            const courseProgress = progress.find((p) => p.courseId === enrollment.courseId);
+            const courseProgress = progress.find((p: any) => p.courseId === (enrollment as any).courseId);
             const progressValue = courseProgress?.progressPercentage || 0;
 
             return (
@@ -78,7 +78,7 @@ export function DashboardContent({ urlState }: DashboardContentProps) {
           <h2 className="text-3xl font-heading font-bold mb-6">Continue Learning</h2>
           <div className="grid gap-4 md:grid-cols-2">
             {enrollments.slice(0, 2).map((enrollment) => {
-              const courseProgress = progress.find((p) => p.courseId === enrollment.courseId);
+              const courseProgress = progress.find((p: any) => p.courseId === (enrollment as any).courseId);
               return (
                 <Card key={enrollment.id} className="hover:shadow-md transition-shadow">
                   <CardHeader>
@@ -96,7 +96,7 @@ export function DashboardContent({ urlState }: DashboardContentProps) {
                     <div className="space-y-3">
                       <Progress value={courseProgress?.progressPercentage || 0} />
                       <Button variant="outline" size="sm" asChild>
-                        <Link href={`/courses/${enrollment.courseId}`}>
+                        <Link href={`/courses/${(enrollment as any).courseId || enrollment.resourceId}`}>
                           Continue
                         </Link>
                       </Button>
@@ -136,7 +136,7 @@ export function DashboardContent({ urlState }: DashboardContentProps) {
             <CardContent>
               <div className="flex items-center justify-between">
                 <div className="text-sm text-muted-foreground">
-                  {activePath.steps.filter((s) => s.type === "required").length} required steps
+                  {activePath.resources.length} resources
                 </div>
                 <Button asChild>
                   <Link href={`/learning-pathways/${activePath.slug}/learn?step=1`}>
