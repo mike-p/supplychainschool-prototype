@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand colors - Blue-based palette */
+    --primary: 210 45% 25%;
+    --primary-foreground: 0 0% 100%;
+    --accent: 200 85% 48%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Background and foreground */
+    --background: 0 0% 100%;
+    --foreground: 210 45% 22%;
+
+    /* Card */
+    --card: 0 0% 100%;
+    --card-foreground: 210 45% 22%;
+
+    /* Border and input */
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+
+    /* Muted */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    /* Radius */
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+    letter-spacing: -0.02em;
+  }
+  h1 {
+    @apply tracking-tight;
+  }
+}
+
