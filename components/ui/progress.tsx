@@ -37,7 +37,7 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>(
               fill="none"
               strokeDasharray={circumference}
               strokeDashoffset={offset}
-              className="text-blue-500 transition-all duration-300"
+              className="text-info transition-all duration-300"
               strokeLinecap="round"
             />
           </svg>
@@ -54,7 +54,7 @@ const Progress = React.forwardRef<HTMLDivElement, ProgressProps>(
       <div className={cn("w-full", className)} ref={ref} {...props}>
         <div className="relative h-2 w-full overflow-hidden rounded-full bg-neutral-200">
           <div
-            className="h-full bg-blue-500 transition-all duration-300"
+            className="h-full bg-info transition-all duration-300"
             style={{ width: `${percentage}%` }}
           />
         </div>

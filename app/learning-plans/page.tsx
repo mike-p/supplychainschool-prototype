@@ -292,17 +292,8 @@ export default function LearningPlansPage() {
         
         {/* Right Side Container */}
         <div className="lg:col-span-1">
-          <div className="space-y-6">
-            <Card>
-              <CardHeader>
-                <CardTitle>Quick Overview</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-sm text-muted-foreground">
-                  Content placeholder - ready for future features.
-                </p>
-              </CardContent>
-            </Card>
+          <div className="bg-neutral-200 rounded-lg flex items-center justify-center min-h-[400px]">
+            <p className="text-neutral-500 text-lg">Placeholder</p>
           </div>
         </div>
       </div>

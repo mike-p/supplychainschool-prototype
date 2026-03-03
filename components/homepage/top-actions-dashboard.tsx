@@ -253,7 +253,7 @@ export function TopActionsDashboard() {
       {actionItems.length > 0 && (
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <AlertCircle className="h-5 w-5 text-red-500" />
+            <AlertCircle className="h-5 w-5 text-error" />
             <h2 className="text-2xl font-heading font-semibold">Action Required</h2>
           </div>
           <div className="space-y-3">
@@ -265,7 +265,7 @@ export function TopActionsDashboard() {
                     <div className="flex items-start justify-between">
                       <div className="flex-1">
                         <div className="flex items-center gap-3 mb-2 flex-wrap">
-                          <Icon className="h-5 w-5 text-red-600" />
+                          <Icon className="h-5 w-5 text-error" />
                           <CardTitle className="text-lg font-heading">{item.title}</CardTitle>
                           {getUrgencyBadge(item.urgency, item.daysUntilDue, item.daysSinceAccess)}
                         </div>
@@ -278,7 +278,7 @@ export function TopActionsDashboard() {
                           </div>
                         )}
                       </div>
-                      <Button size="sm" className="bg-red-600 hover:bg-red-700 text-white" asChild>
+                      <Button size="sm" className="bg-error hover:bg-red-700 text-white" asChild>
                         <Link href={item.link}>
                           <span className="flex items-center">
                             Take Action

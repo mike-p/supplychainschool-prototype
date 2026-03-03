@@ -64,10 +64,10 @@ export function TextResource({ resource, onMarkComplete }: TextResourceProps) {
         <div className="mt-6 flex items-center justify-between">
           <div className="text-sm text-muted-foreground">
             {hasScrolledToEnd && !isCompleted && (
-              <span className="text-green-600">You've reached the end</span>
+              <span className="text-success">You've reached the end</span>
             )}
             {isCompleted && (
-              <span className="flex items-center gap-2 text-green-600">
+              <span className="flex items-center gap-2 text-success">
                 <CheckCircle2 className="h-4 w-4" />
                 Completed
               </span>

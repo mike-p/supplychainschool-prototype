@@ -106,7 +106,7 @@ export function ResourceTabs({ resource }: ResourceTabsProps) {
             <CardContent>
               {resource.resourceType === "pdf" && resource.fileUrl ? (
                 <div className="flex items-center gap-3 p-4 border border-border rounded-lg">
-                  <FileText className="h-8 w-8 text-red-500" />
+                  <FileText className="h-8 w-8 text-error" />
                   <div className="flex-1">
                     <p className="font-medium">{resource.title}</p>
                     <p className="text-sm text-muted-foreground">PDF Document</p>
@@ -123,7 +123,7 @@ export function ResourceTabs({ resource }: ResourceTabsProps) {
                 </div>
               ) : resource.resourceType === "weblink" && resource.url ? (
                 <div className="flex items-center gap-3 p-4 border border-border rounded-lg">
-                  <LinkIcon className="h-8 w-8 text-blue-600" />
+                  <LinkIcon className="h-8 w-8 text-info" />
                   <div className="flex-1">
                     <p className="font-medium">{resource.title}</p>
                     <p className="text-sm text-muted-foreground break-all">{resource.url}</p>

@@ -34,7 +34,7 @@ export function AlertBanner({ alerts }: AlertBannerProps) {
         <div className="flex items-start gap-4">
           <div className="flex-shrink-0">
             <div className="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center">
-              <AlertTriangle className="h-5 w-5 text-red-600" />
+              <AlertTriangle className="h-5 w-5 text-error" />
             </div>
           </div>
           <div className="flex-1">
@@ -60,9 +60,9 @@ export function AlertBanner({ alerts }: AlertBannerProps) {
                 >
                   <div className="flex items-center gap-3 flex-1">
                     {alert.type === "overdue" ? (
-                      <Calendar className="h-4 w-4 text-red-600" />
+                      <Calendar className="h-4 w-4 text-error" />
                     ) : alert.type === "lapsing" ? (
-                      <Clock className="h-4 w-4 text-orange-600" />
+                      <Clock className="h-4 w-4 text-warning" />
                     ) : (
                       <Clock className="h-4 w-4 text-yellow-600" />
                     )}

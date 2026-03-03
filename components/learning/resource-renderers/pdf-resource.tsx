@@ -64,7 +64,7 @@ export function PdfResource({ resource, onMarkComplete }: PdfResourceProps) {
         </CardHeader>
         <CardContent>
           <div className="border border-border rounded-lg p-12 text-center">
-            <FileText className="h-16 w-16 text-red-500 mx-auto mb-4" />
+            <FileText className="h-16 w-16 text-error mx-auto mb-4" />
             <p className="text-muted-foreground mb-4">{resource.title}</p>
             <p className="text-xs text-muted-foreground mb-4">
               PDF viewer would be embedded here
@@ -92,7 +92,7 @@ export function PdfResource({ resource, onMarkComplete }: PdfResourceProps) {
           {/* PDF Viewer Placeholder */}
           <div className="border border-border rounded-lg bg-neutral-50 aspect-[8.5/11] flex items-center justify-center">
             <div className="text-center">
-              <FileText className="h-16 w-16 text-red-500 mx-auto mb-4" />
+              <FileText className="h-16 w-16 text-error mx-auto mb-4" />
               <p className="text-muted-foreground mb-2">PDF Viewer</p>
               <p className="text-xs text-muted-foreground">
                 Page {currentPage} of {totalPages || "?"}
@@ -143,7 +143,7 @@ export function PdfResource({ resource, onMarkComplete }: PdfResourceProps) {
 
           {/* Completion Status */}
           {isCompleted && (
-            <div className="flex items-center gap-2 text-sm text-green-600">
+            <div className="flex items-center gap-2 text-sm text-success">
               <CheckCircle2 className="h-4 w-4" />
               Completed
             </div>

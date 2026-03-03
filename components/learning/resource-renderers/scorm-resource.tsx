@@ -74,7 +74,7 @@ export function ScormResource({ resource, onExit, backLink, onMarkComplete }: Sc
         <CardContent>
           <div className="aspect-video bg-neutral-100 rounded-lg flex items-center justify-center border border-border">
             <div className="text-center">
-              <Activity className="h-16 w-16 text-green-500 mx-auto mb-4" />
+              <Activity className="h-16 w-16 text-success mx-auto mb-4" />
               <p className="text-muted-foreground mb-2">{resource.title}</p>
               <p className="text-xs text-muted-foreground">
                 SCORM module would be embedded here
@@ -144,7 +144,7 @@ export function ScormResource({ resource, onExit, backLink, onMarkComplete }: Sc
               <span>Module Progress: {scormProgress}%</span>
             </div>
             {isCompleted && (
-              <div className="flex items-center gap-2 text-sm text-green-600">
+              <div className="flex items-center gap-2 text-sm text-success">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>Module Completed</span>
               </div>

@@ -71,7 +71,7 @@ export function WeblinkResource({ resource, onMarkComplete }: WeblinkResourcePro
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0">
                 <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
-                  <LinkIcon className="h-6 w-6 text-blue-600" />
+                  <LinkIcon className="h-6 w-6 text-info" />
                 </div>
               </div>
               <div className="flex-1 min-w-0">
@@ -98,7 +98,7 @@ export function WeblinkResource({ resource, onMarkComplete }: WeblinkResourcePro
                 <span>Link opened. Review the content, then mark as complete when finished.</span>
               )}
               {isCompleted && (
-                <span className="flex items-center gap-2 text-green-600">
+                <span className="flex items-center gap-2 text-success">
                   <CheckCircle2 className="h-4 w-4" />
                   Completed
                 </span>
